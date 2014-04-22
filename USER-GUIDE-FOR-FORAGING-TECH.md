@@ -1,7 +1,8 @@
+
 ##- About Foraging Tech -
 Foraging Tech is an application to operate Parrot AR. Drone 2.0 quadrocopter under Android platform. It is a part of research project ‘Drones for foraging’, under the supervision of Dr. Carl DiSalvo. The purpose of this application is for implementing detecting fruits, evading obstacles while flying, autonomous flying to gather data related to foraging. The application is still under development, but it can bring huge impact on the industry when all features are fully implemented.
 
-- Features Notes -
+##- Features Notes -
 1. Manual Control
 There are two kinds of mode in Foraging Tech. First mode is manual control mode. In manual control mode, there is two joysticks on the left and right bottom of screen. Left joystick is for moving forward / backward / left / right. It moves based on the current orientation of drone, not the orientation of user, or device. Right joystick is for turning left / right, or moving up / down. Emergency button should be treated carefully because it cuts off power of motors instantly. If it falls from high position, it will break legs. Also, Emergency button can be used for recalibrating drone’s orientation after drone hits something and falls down. When user presses Emergency button, it changes into Calibrating button. Hit again to take off drone again after collision.
 
@@ -19,7 +20,8 @@ Navigating mode is originally designed to send a drone to specific position on t
 3) Press Take Off button. If a drone doesn’t take off, press Emergency button twice to re-calibrate orientation.
 4) Start Navigating button to start navigating, or Press Stop Navigating button to stop navigating.
 * Demo video for the navigating mode can be found in this link: http://youtu.be/NWHXcDzO0xw
-- Important Notes -
+
+##- Important Notes -
 There are many user-convenient features are not implemented, because it is still under development.
 1. Image File Browser 
 Foraging Tech use OpenCV for Android to do image processing. If user first installs Foraging Tech, the pop-up windows shows up to ask install OpenCV Manager. If user clicks Yes, It will redirect the Google Market to download OpenCV Manager.
@@ -52,13 +54,13 @@ After putting map files into SD Card, user can see the list of map files in Navi
 
 
  
-- Dev Notes -
+##- Dev Notes -
 1. ARDroneForP5: Foraging Tech used ARDroneForP5 to get the socket communication between Android device and a parrot. ARDroneForP5 source code can be found in https://github.com/shigeodayo/ARDroneForP5
 2. AR. Drone 2.0: Parrot released the SDK 2.0 package for developing various platforms. It’s not easy to modify in Android platform because it uses c language internally. However, the pdf documentation is useful to find the socket communication for operating drone. AR. Drone 2.0 SDK can be download from here: https://projects.ardrone.org/attachments/download/514/ARDrone_SDK_2_0_1.tar.gz
 3. OpenCV for Android: OpenCV provides many useful libraries for processing image. Foraging Tech uses OpenCV for Android to apply Canny Edge Detection, and Hough Circles. OpenCV for Android can be downloaded from here: http://opencv.org/
 4. HelloMap3D: HelloMap3D is library for Android to show maps on Android fragment. This library is useful because it can import map files stored in SD Card. HelloMap3D project can be found here: https://github.com/nutiteq/hellomap3d
 5. MapsForge: MapsForge is a project of creating open source map files. MapsForge map files can be imported through HelloMap3D library. MapsForge project can be found here: https://code.google.com/p/mapsforge/
 
-- Release Notes -
+##- Release Notes -
 1. Foraging Tech application is still under development, so user cannot download from Google Market. There is a ways to install Foraging Tech on Android device, through Foraging Tech git hub: https://github.com/happykarl/ForagingTech. There is ForagingTech.apk file under /bin/ directory. Put ForagingTech.apk file in Android device and install through file browser.
 2. If you have any question or critical bug related Foraging Tech, contact developer, Karl Kim: felicekarl@gmail.com
