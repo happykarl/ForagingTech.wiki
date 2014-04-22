@@ -42,12 +42,12 @@ After downloading maps that user needs to, user needs to put map files into SD C
 After putting map files into SD Card, user can see the list of map files in Navigating Mode. User doesn’t need to select a map every time, because application remember the file name of last selected map.
  
 ##- Dev Notes -
-###1. ARDroneForP5: Foraging Tech used ARDroneForP5 to get the socket communication between Android device and a parrot. ARDroneForP5 source code can be found in https://github.com/shigeodayo/ARDroneForP5
-###2. AR. Drone 2.0: Parrot released the SDK 2.0 package for developing various platforms. It’s not easy to modify in Android platform because it uses c language internally. However, the pdf documentation is useful to find the socket communication for operating drone. AR. Drone 2.0 SDK can be download from here: https://projects.ardrone.org/attachments/download/514/ARDrone_SDK_2_0_1.tar.gz
-###3. OpenCV for Android: OpenCV provides many useful libraries for processing image. Foraging Tech uses OpenCV for Android to apply Canny Edge Detection, and Hough Circles. OpenCV for Android can be downloaded from here: http://opencv.org/
-###4. HelloMap3D: HelloMap3D is library for Android to show maps on Android fragment. This library is useful because it can import map files stored in SD Card. HelloMap3D project can be found here: https://github.com/nutiteq/hellomap3d
-###5. MapsForge: MapsForge is a project of creating open source map files. MapsForge map files can be imported through HelloMap3D library. MapsForge project can be found here: https://code.google.com/p/mapsforge/
+1. ARDroneForP5: Foraging Tech used ARDroneForP5 to get the socket communication between Android device and a parrot. ARDroneForP5 source code can be found in https://github.com/shigeodayo/ARDroneForP5
+2. AR. Drone 2.0: Parrot released the SDK 2.0 package for developing various platforms. It’s not easy to modify in Android platform because it uses c language internally. However, the pdf documentation is useful to find the socket communication for operating drone. AR. Drone 2.0 SDK can be download from here: https://projects.ardrone.org/attachments/download/514/ARDrone_SDK_2_0_1.tar.gz
+3. OpenCV for Android: OpenCV provides many useful libraries for processing image. Foraging Tech uses OpenCV for Android to apply Canny Edge Detection, and Hough Circles. OpenCV for Android can be downloaded from here: http://opencv.org/
+4. HelloMap3D: HelloMap3D is library for Android to show maps on Android fragment. This library is useful because it can import map files stored in SD Card. HelloMap3D project can be found here: https://github.com/nutiteq/hellomap3d
+5. MapsForge: MapsForge is a project of creating open source map files. MapsForge map files can be imported through HelloMap3D library. MapsForge project can be found here: https://code.google.com/p/mapsforge/
 
 ##- Release Notes -
-###1. Foraging Tech application is still under development, so user cannot download from Google Market. There is a ways to install Foraging Tech on Android device, through Foraging Tech git hub: https://github.com/happykarl/ForagingTech. There is ForagingTech.apk file under /bin/ directory. Put ForagingTech.apk file in Android device and install through file browser.
-###2. If you have any question or critical bug related Foraging Tech, contact developer, Karl Kim: felicekarl@gmail.com
+1. Foraging Tech application is still under development, so user cannot download from Google Market. There is a ways to install Foraging Tech on Android device, through Foraging Tech git hub: https://github.com/happykarl/ForagingTech. There is ForagingTech.apk file under /bin/ directory. Put ForagingTech.apk file in Android device and install through file browser.
+2. If you have any question or critical bug related Foraging Tech, contact developer, Karl Kim: felicekarl@gmail.com
