@@ -51,4 +51,4 @@ After putting map files into SD Card, user can see the list of map files in Navi
 
 ##- Release Notes -
 1. Foraging Tech application is still under development, so user cannot download from Google Market. There is a ways to install Foraging Tech on Android device, through Foraging Tech git hub: https://github.com/happykarl/ForagingTech. There is ForagingTech.apk file under /bin/ directory. Put ForagingTech.apk file in Android device and install through file browser.
-2. If you have any question or critical bug related Foraging Tech, contact developer, Karl Kim: felicekarl@gmail.com
+2. If you have any question or critical bug related Foraging Tech, contact developer, Karl Kim: captainwhale52@gmail.com
